@@ -1,0 +1,60 @@
+{
+  "agent_instructions": {
+    "active_skills": [
+      "next.md",
+      "postgres.md",
+      "prisma.md",
+      "react.md",
+      "tailwind.md"
+    ],
+    "docs_directory": "onpkg_docs/"
+  },
+  "architecture": {
+    "routing": "src/app"
+  },
+  "packages": {
+    "added_by_agent": [],
+    "core": [
+      "@types/node",
+      "@types/react",
+      "@types/react-dom",
+      "next",
+      "react",
+      "react-dom",
+      "typescript"
+    ]
+  },
+  "project": {
+    "name": "viralmarketingagency-xyz",
+    "package_manager": "bun",
+    "runtime": "bun",
+    "stack": "next-app"
+  },
+  "scripts": {
+    "build": "next build",
+    "dev": "next dev",
+    "lint": "next lint",
+    "start": "next start"
+  },
+  "sources": {
+    "directories": [
+      "src/app"
+    ],
+    "file_patterns": [
+      "*.css",
+      "*.json",
+      "*.md",
+      "*.ts",
+      "*.tsx"
+    ],
+    "files": [
+      "README.md",
+      "next.config.ts",
+      "package.json",
+      "src/app/globals.css",
+      "src/app/layout.tsx",
+      "src/app/page.tsx",
+      "tsconfig.json"
+    ]
+  }
+}

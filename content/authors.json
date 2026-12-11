@@ -1,0 +1,32 @@
+[
+  {
+    "id": "hannah-lindstrom",
+    "name": "Hannah Lindstrom",
+    "role": "Managing Partner, Distribution Strategy",
+    "bio": "Former growth director for two consumer subscription brands. Focuses on viral cycle times, cross-platform narrative testing, and paid-organic unit economics.",
+    "credentials": "11 years in consumer acquisition and editorial growth systems",
+    "sameAs": [
+      "https://www.linkedin.com/company/viralmarketingagency-xyz"
+    ]
+  },
+  {
+    "id": "david-okafor",
+    "name": "David Okafor",
+    "role": "Head of Creator Systems",
+    "bio": "Builds high-volume creator seeding operations across beauty, consumer hardware, and mobile apps. Oversees creator vetting, briefing workflows, and whitelisting rights.",
+    "credentials": "Managed 4,200+ micro- and nano-creator seeding placements",
+    "sameAs": [
+      "https://www.linkedin.com/company/viralmarketingagency-xyz"
+    ]
+  },
+  {
+    "id": "priya-subramanian",
+    "name": "Priya Subramanian",
+    "role": "Principal Retention & Search Analyst",
+    "bio": "Studies frame-level short-form retention decay, social search query intent, and Generative Engine Optimization for high-growth software and DTC companies.",
+    "credentials": "M.S. Applied Statistics; leads quarterly distribution benchmark reports",
+    "sameAs": [
+      "https://www.linkedin.com/company/viralmarketingagency-xyz"
+    ]
+  }
+]

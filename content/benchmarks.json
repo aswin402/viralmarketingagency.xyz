@@ -1,0 +1,107 @@
+{
+  "updatedAt": "2026-11-18",
+  "sourceNote": "Synthesized from 2025-2026 cross-platform short-form studies (Socialinsider, Metricool, Revid) and internal agency campaign telemetry.",
+  "platformBenchmarks": [
+    {
+      "platform": "TikTok",
+      "avgEngagementRate": "2.6% – 2.8%",
+      "optimalDuration": "15 – 30s (or 120s+ story arcs)",
+      "primaryStrength": "Highest cold-start organic discovery for zero-follower accounts",
+      "paidBridge": "Spark Ads (native creator handle whitelisting)"
+    },
+    {
+      "platform": "Instagram Reels",
+      "avgEngagementRate": "0.45% – 0.65%",
+      "optimalDuration": "12 – 28s",
+      "primaryStrength": "Highest direct-message share velocity and comment depth per view",
+      "paidBridge": "Meta Partnership Ads"
+    },
+    {
+      "platform": "YouTube Shorts",
+      "avgEngagementRate": "0.30% – 0.50%",
+      "optimalDuration": "20 – 45s",
+      "primaryStrength": "200B+ daily views with durable search indexing and long-form funneling",
+      "paidBridge": "YouTube Demand Gen & Shorts In-Feed"
+    }
+  ],
+  "methodologyPhases": [
+    {
+      "phase": "Week 1–2",
+      "title": "Telemetry & Narrative Architecture",
+      "summary": "Audit category search queries, map existing comment-section objections, and script 12 distinct hook angles rooted in genuine product contrast rather than trending audio gimmicks.",
+      "deliverable": "Hook Hypothesis Matrix & Format Playbook"
+    },
+    {
+      "phase": "Week 3–4",
+      "title": "Lo-Fi Creative Sprint & Retention Calibration",
+      "summary": "Produce and publish 20+ native vertical variants testing opening two-frame movement, pacing density, and visual proof. Measure 2-second hold rate, average watch time, and share-to-view ratio.",
+      "deliverable": "Retention Curve Diagnostics & Winning Script Templates"
+    },
+    {
+      "phase": "Week 5–8",
+      "title": "Coordinated Creator Seeding Cascade",
+      "summary": "Dispatch product and open-ended creative briefs to 100–300 vetted nano- and micro-creators clustered inside tight release windows so audiences encounter the brand across multiple trusted feeds in the same week.",
+      "deliverable": "Seeded Creator Roster & Earned Media Ledger"
+    },
+    {
+      "phase": "Week 9–12",
+      "title": "Whitelisted Amplification & Search Capture",
+      "summary": "Secure usage rights on the top 10% organic breakout clips, deploy Spark and Partnership Ads to slash blended CPA by 30–50%, and publish editorial SEO/GEO hubs that capture the resulting branded search surge.",
+      "deliverable": "Compounding Paid-Organic Flywheel & Attribution Report"
+    }
+  ],
+  "engagementModels": [
+    {
+      "name": "Distribution Sprint",
+      "cadence": "90-Day Pilot",
+      "investment": "$12,000 / month",
+      "bestFor": "Seed to Series A startups and DTC challengers validating repeatable short-form acquisition.",
+      "includes": [
+        "24 native short-form video concepts and edits per month",
+        "75 vetted nano/micro creator seedings per month",
+        "Bi-weekly retention diagnostics and hook iteration",
+        "Whitelisting rights coordination for top breakout clips"
+      ]
+    },
+    {
+      "name": "Full Cascade Retainer",
+      "cadence": "Ongoing Quarterly",
+      "investment": "$24,000 / month",
+      "bestFor": "Scaling consumer brands and B2B SaaS teams turning viral social into a primary channel.",
+      "includes": [
+        "45+ short-form creative variants across TikTok, Reels, and Shorts",
+        "200+ monthly creator seedings with automated fulfillment workflows",
+        "Spark Ads & Meta Partnership Ads creative scaling",
+        "4 SEO & GEO editorial research articles capturing social search demand"
+      ]
+    },
+    {
+      "name": "Category Launch System",
+      "cadence": "Custom 6-Week Intensive",
+      "investment": "From $38,000 fixed",
+      "bestFor": "Product launches, fundraises, hardware drops, and category rebrands requiring synchronized density.",
+      "includes": [
+        "Synchronized 72-hour creator wave across 150+ voices",
+        "Founder-led narrative film + 30 derivative vertical clips",
+        "Cultural seeding across X, LinkedIn, Reddit, and short-form feeds",
+        "Dedicated launch measurement desk and post-mortem dossier"
+      ]
+    }
+  ],
+  "calculatorDefaults": {
+    "kFactor": {
+      "initialUsers": 2500,
+      "invitesPerUser": 3.5,
+      "conversionRate": 26,
+      "cycleDays": 7
+    },
+    "seeding": {
+      "creatorsSeeded": 120,
+      "avgFollowers": 22000,
+      "unitCost": 42,
+      "postingRate": 45,
+      "benchmarkCpm": 18,
+      "avgOrderValue": 78
+    }
+  }
+}

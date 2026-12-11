@@ -1,0 +1,291 @@
+@import "tailwindcss";
+@import "tw-animate-css";
+@import "shadcn/tailwind.css";
+
+@custom-variant dark (&:is(.dark *));
+
+@theme inline {
+  --font-sans: var(--font-instrument-sans), ui-sans-serif, system-ui, sans-serif;
+  --font-heading: var(--font-instrument-sans), ui-sans-serif, system-ui, sans-serif;
+  --font-serif: var(--font-newsreader), ui-serif, Georgia, serif;
+
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+  --color-card: var(--card);
+  --color-card-foreground: var(--card-foreground);
+  --color-popover: var(--popover);
+  --color-popover-foreground: var(--popover-foreground);
+  --color-primary: var(--primary);
+  --color-primary-foreground: var(--primary-foreground);
+  --color-secondary: var(--secondary);
+  --color-secondary-foreground: var(--secondary-foreground);
+  --color-muted: var(--muted);
+  --color-muted-foreground: var(--muted-foreground);
+  --color-accent: var(--accent);
+  --color-accent-foreground: var(--accent-foreground);
+  --color-destructive: var(--destructive);
+  --color-border: var(--border);
+  --color-input: var(--input);
+  --color-ring: var(--ring);
+
+  /* Custom editorial 60-30-10 semantic tokens */
+  --color-paper: var(--paper);
+  --color-stone: var(--stone);
+  --color-obsidian: var(--obsidian);
+  --color-obsidian-elevated: var(--obsidian-elevated);
+  --color-obsidian-foreground: var(--obsidian-foreground);
+  --color-obsidian-muted: var(--obsidian-muted);
+  --color-terracotta: var(--terracotta);
+  --color-terracotta-soft: var(--terracotta-soft);
+  --color-terracotta-dark: var(--terracotta-dark);
+  --color-rule: var(--rule);
+
+  --radius-sm: 4px;
+  --radius-md: 6px;
+  --radius-lg: 8px;
+  --radius-xl: 12px;
+}
+
+:root {
+  /* 60% Dominant: Warm editorial alabaster paper */
+  --background: #F7F5EE;
+  --paper: #F7F5EE;
+  --card: #FCFBF7;
+  --popover: #FCFBF7;
+
+  /* 30% Secondary: Deep obsidian ink, warm stone surfaces, crisp 1px drafting rules */
+  --foreground: #141413;
+  --card-foreground: #141413;
+  --popover-foreground: #141413;
+  --primary: #141413;
+  --primary-foreground: #F7F5EE;
+  --secondary: #ECE8DD;
+  --secondary-foreground: #141413;
+  --stone: #ECE8DD;
+  --muted: #EFECE3;
+  --muted-foreground: #54514B;
+  --border: #DDD8CA;
+  --rule: #DDD8CA;
+  --input: #D2CCB9;
+  --ring: #141413;
+
+  --obsidian: #141413;
+  --obsidian-elevated: #1E1D1B;
+  --obsidian-foreground: #F7F5EE;
+  --obsidian-muted: #B6B1A6;
+
+  /* 10% Accent: Restrained editorial burnt terracotta */
+  --terracotta: #B84A27;
+  --terracotta-soft: #F3E5DF;
+  --terracotta-dark: #E0724E;
+  --accent: #EFECE3;
+  --accent-foreground: #141413;
+  --destructive: #B42318;
+
+  --radius: 0.5rem;
+}
+
+@layer base {
+  * {
+    @apply border-border outline-ring/50;
+  }
+
+  html {
+    @apply scroll-smooth bg-background text-foreground font-sans antialiased;
+    font-feature-settings: "ss01" on, "cv01" on;
+  }
+
+  body {
+    @apply bg-background text-foreground selection:bg-obsidian selection:text-paper;
+  }
+
+  h1, h2, h3, h4, h5, h6 {
+    @apply font-sans tracking-tight text-foreground;
+  }
+}
+
+/* Tabular figures for metrics, pricing, and benchmark tables */
+.tabular-nums {
+  font-variant-numeric: tabular-nums;
+}
+
+/* Anthropic-inspired editorial type roles */
+.type-hero {
+  font-size: clamp(2.35rem, 4.8vw, 4rem);
+  line-height: 1.08;
+  letter-spacing: -0.03em;
+  font-weight: 700;
+}
+
+.type-page-title {
+  font-size: clamp(2rem, 3.8vw, 3.25rem);
+  line-height: 1.04;
+  letter-spacing: -0.025em;
+  font-weight: 700;
+}
+
+.type-editorial-heading {
+  font-size: clamp(1.65rem, 2.6vw, 2.25rem);
+  line-height: 1.22;
+  letter-spacing: -0.02em;
+  font-weight: 400;
+}
+
+.type-article-body {
+  font-family: var(--font-serif);
+  font-size: 1.0625rem; /* 17px */
+  line-height: 1.58; /* ~26.8px */
+  font-weight: 400;
+}
+
+.type-caption {
+  font-size: 0.75rem;
+  line-height: 1.25;
+  letter-spacing: 0.02em;
+  font-weight: 400;
+}
+
+/* Long-form editorial Markdown prose (Newsreader serif body + Instrument Sans headings) */
+.editorial-prose {
+  font-family: var(--font-serif);
+  font-size: 1.0625rem;
+  line-height: 1.62;
+  color: var(--foreground);
+}
+
+.editorial-prose > * + * {
+  margin-top: 1.35rem;
+}
+
+.editorial-prose h2 {
+  font-family: var(--font-sans);
+  font-size: clamp(1.5rem, 2.2vw, 1.85rem);
+  line-height: 1.22;
+  letter-spacing: -0.02em;
+  font-weight: 600;
+  color: var(--foreground);
+  margin-top: 3rem;
+  margin-bottom: 1rem;
+  padding-top: 1.5rem;
+  border-top: 1px solid var(--border);
+  scroll-margin-top: 6rem;
+}
+
+.editorial-prose h3 {
+  font-family: var(--font-sans);
+  font-size: 1.25rem;
+  line-height: 1.35;
+  letter-spacing: -0.015em;
+  font-weight: 600;
+  color: var(--foreground);
+  margin-top: 2.15rem;
+  margin-bottom: 0.75rem;
+  scroll-margin-top: 6rem;
+}
+
+.editorial-prose p {
+  color: #1F1E1C;
+}
+
+.editorial-prose strong {
+  font-weight: 600;
+  color: var(--foreground);
+}
+
+.editorial-prose a {
+  color: var(--foreground);
+  text-decoration: underline;
+  text-decoration-color: var(--terracotta);
+  text-underline-offset: 4px;
+  text-decoration-thickness: 1px;
+  transition: color 150ms ease;
+}
+
+.editorial-prose a:hover {
+  color: var(--terracotta);
+}
+
+.editorial-prose ul,
+.editorial-prose ol {
+  padding-left: 1.4rem;
+  display: flex;
+  flex-direction: column;
+  gap: 0.65rem;
+}
+
+.editorial-prose ul {
+  list-style-type: disc;
+}
+
+.editorial-prose ol {
+  list-style-type: decimal;
+}
+
+.editorial-prose li::marker {
+  color: var(--terracotta);
+  font-family: var(--font-sans);
+  font-weight: 500;
+}
+
+.editorial-prose blockquote {
+  border-left: 2px solid var(--terracotta);
+  padding-left: 1.25rem;
+  margin-top: 2rem;
+  margin-bottom: 2rem;
+  font-style: italic;
+  color: var(--muted-foreground);
+}
+
+.editorial-prose table {
+  width: 100%;
+  border-collapse: collapse;
+  font-family: var(--font-sans);
+  font-size: 0.875rem;
+  line-height: 1.45;
+  margin-top: 2rem;
+  margin-bottom: 2rem;
+  background-color: var(--card);
+  border: 1px solid var(--border);
+  border-radius: 8px;
+  overflow: hidden;
+  display: block;
+  overflow-x: auto;
+}
+
+.editorial-prose thead {
+  background-color: var(--stone);
+}
+
+.editorial-prose th {
+  text-align: left;
+  font-weight: 600;
+  color: var(--foreground);
+  padding: 0.85rem 1rem;
+  border-bottom: 1px solid var(--border);
+  white-space: nowrap;
+}
+
+.editorial-prose td {
+  padding: 0.85rem 1rem;
+  border-bottom: 1px solid var(--border);
+  color: #292825;
+  vertical-align: top;
+}
+
+.editorial-prose tbody tr:last-child td {
+  border-bottom: none;
+}
+
+.editorial-prose code {
+  font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+  font-size: 0.85em;
+  background-color: var(--stone);
+  padding: 0.15rem 0.35rem;
+  border-radius: 4px;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+}

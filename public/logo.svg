@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 420 72" width="420" height="72" role="img" aria-label="viralmarketingagency.xyz logo">
+  <g transform="translate(4 4) scale(0.125)">
+    <rect x="16" y="16" width="480" height="480" rx="108" fill="#141413" />
+    <circle cx="132" cy="256" r="42" fill="#E0724E" />
+    <path d="M 204.7 163.0 C 233.3 185.4 250.0 219.7 250.0 256.0 C 250.0 292.3 233.3 326.6 204.7 349.0" fill="none" stroke="#F7F5EE" stroke-width="34" stroke-linecap="round" />
+    <path d="M 267.2 105.9 C 309.7 144.2 334.0 198.8 334.0 256.0 C 334.0 313.2 309.7 367.8 267.2 406.1" fill="none" stroke="#F7F5EE" stroke-width="30" stroke-linecap="round" />
+    <path d="M 357.4 79.9 C 396.7 130.2 418.0 192.2 418.0 256.0 C 418.0 319.8 396.7 381.8 357.4 432.1" fill="none" stroke="#B6B1A6" stroke-width="26" stroke-linecap="round" />
+  </g>
+  <text
+    x="84"
+    y="44"
+    fill="#141413"
+    font-family="'Instrument Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif"
+    font-size="24"
+    font-weight="600"
+    letter-spacing="-0.025em"
+  >
+    viralmarketingagency<tspan fill="#B84A27">.xyz</tspan>
+  </text>
+</svg>
